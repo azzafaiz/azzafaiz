@@ -25,4 +25,7 @@ Monitors IV flow in hospitals and alerts staff when the flow becomes abnormal, s
 
 Working on improving my embedded and IoT skills through projects, and open to internships where I can learn from a real engineering team.
 
-Feel free to check out my projects. You can reach me here on GitHub: [github.com/azzafaiz](https://github.com/azzafaiz)
+Feel free to check out my projects.
+
+- GitHub: [github.com/azzafaiz](https://github.com/azzafaiz)
+- LinkedIn: [linkedin.com/in/azza-faiz-0a21b0349](https://www.linkedin.com/in/azza-faiz-0a21b0349)
