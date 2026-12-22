@@ -28,4 +28,4 @@ Working on improving my embedded and IoT skills through projects, and open to in
 Feel free to check out my projects.
 
 - GitHub: [github.com/azzafaiz](https://github.com/azzafaiz)
-- LinkedIn: [linkedin.com/in/azza-faiz-0a21b0349](https://www.linkedin.com/in/azza-faiz-0a21b0349)
+- LinkedIn: [linkedin.com/in/azza-faiz](https://www.linkedin.com/in/azza-faiz)
