@@ -1,6 +1,6 @@
 # Hi, I'm Azza Faiz
 
-I'm a B.Tech Electrical Engineering student. Most of my projects are IoT-based — I work with sensors, microcontrollers and dashboards, and I like building things that solve actual problems around me.
+I'm a third-year B.Tech Electrical and Electronics Engineering student at Mar Athanasius College of Engineering (MACE), Kochi. Most of my projects are IoT-based — I work with sensors, microcontrollers and dashboards, and I like building things that solve actual problems around me.
 
 Right now I'm looking for internship opportunities in IoT, embedded systems and power systems.
 
