@@ -9,7 +9,7 @@ Right now I'm looking for internship opportunities in IoT, embedded systems and 
 **[Smart Grid Fault Detection & Automatic Rerouting](https://github.com/azzafaiz/smart-grid-fault-detection)**
 Detects faults in electrical lines in real time, isolates the faulty section using relays, and reroutes power through another path. Built with ESP8266, current sensors and a Firebase dashboard to monitor everything live.
 
-**[IV Infiltration Monitoring System](https://github.com/azzafaiz/Iv-infiltration)**
+**[IV Infiltration Monitoring System](https://github.com/azzafaiz/iv-infiltration-monitoring-system)**
 Monitors IV flow in hospitals and alerts staff when the flow becomes abnormal, so infiltration is caught early instead of depending only on manual checking. Built with Arduino/ESP, sensors, LED alerts and Firebase.
 
 ## Skills
