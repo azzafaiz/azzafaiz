@@ -1,0 +1,28 @@
+# Hi, I'm Azza Faiz
+
+I'm a B.Tech Electrical Engineering student. Most of my projects are IoT-based — I work with sensors, microcontrollers and dashboards, and I like building things that solve actual problems around me.
+
+Right now I'm looking for internship opportunities in IoT, embedded systems and power systems.
+
+## My projects
+
+**[Smart Grid Fault Detection & Automatic Rerouting](https://github.com/azzafaiz/smart-grid-fault-detection)**
+Detects faults in electrical lines in real time, isolates the faulty section using relays, and reroutes power through another path. Built with ESP8266, current sensors and a Firebase dashboard to monitor everything live.
+
+**[IV Infiltration Monitoring System](https://github.com/azzafaiz/Iv-infiltration)**
+Monitors IV flow in hospitals and alerts staff when the flow becomes abnormal, so infiltration is caught early instead of depending only on manual checking. Built with Arduino/ESP, sensors, LED alerts and Firebase.
+
+## Skills
+
+- ESP8266, Arduino
+- Embedded C/C++
+- Sensors and relay modules
+- Firebase Realtime Database
+- HTML, CSS, JavaScript
+- Git and GitHub
+
+## Currently
+
+Working on improving my embedded and IoT skills through projects, and open to internships where I can learn from a real engineering team.
+
+Feel free to check out my projects. You can reach me here on GitHub: [github.com/azzafaiz](https://github.com/azzafaiz)
