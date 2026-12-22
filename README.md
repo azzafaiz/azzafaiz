@@ -10,7 +10,19 @@ Right now I'm looking for internship opportunities in IoT, embedded systems and 
 Detects faults in electrical lines in real time, isolates the faulty section using relays, and reroutes power through another path. Built with ESP8266, current sensors and a Firebase dashboard to monitor everything live.
 
 **[IV Infiltration Monitoring System](https://github.com/azzafaiz/iv-infiltration-monitoring-system)**
-Monitors IV flow in hospitals and alerts staff when the flow becomes abnormal, so infiltration is caught early instead of depending only on manual checking. Built with Arduino/ESP, sensors, LED alerts and Firebase.
+Winner, IEEE HackHer hackathon (Rs. 20,000 prize). Monitors IV flow in hospitals and alerts staff when the flow becomes abnormal, so infiltration is caught early instead of depending only on manual checking. Built with Arduino/ESP, sensors, LED alerts and Firebase.
+
+**[PWM Driven Motor Control](https://github.com/azzafaiz/pwm-driven-motor-control)**
+PWM based system to control DC motor speed smoothly and efficiently. Micro project report included.
+
+**[Electrical Pole Tilt Detection System](https://github.com/azzafaiz/electrical-pole-tilt-detection-system)**
+Sensor-based system to monitor electrical pole inclination and flag abnormal tilt. Micro project report included.
+
+**[Electronic Queue Management System](https://github.com/azzafaiz/electronic-queue-management-system)**
+Electronic system to manage and display queue progression. Micro project report included.
+
+**[Digital Dice](https://github.com/azzafaiz/digital-dice)**
+Electronic dice that generates and displays random numbers.
 
 ## Skills
 
@@ -19,6 +31,7 @@ Monitors IV flow in hospitals and alerts staff when the flow becomes abnormal, s
 - Sensors and relay modules
 - Firebase Realtime Database
 - HTML, CSS, JavaScript
+- LTSpice, Proteus, MATLAB, AutoCAD, Fusion 360
 - Git and GitHub
 
 ## Currently
